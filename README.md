@@ -1,3 +1,4 @@
+![Earth Observation Portfolio](./GitHub_Banner.png)
 ## About
 
 My main interest is in satellite Earth observation for environmental applications, particularly natural disasters, forestry, and climate. I am also interested in upstream Earth observation, including sensor physics and forward modelling for satellite mission design.
